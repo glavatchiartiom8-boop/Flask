@@ -1,0 +1,45 @@
+
+.section {
+    border-color: #D42B28;
+    border-style: solid;
+    border-radius: 20px;
+    background-color: #D42B28;
+    text-align: center;
+    color: white;
+    margin: 0px 0px 40px;
+}
+
+.section2 {
+    border-color: #2D2DBA;
+    border-style: solid;
+    border-radius: 20px;
+    background-color: #2D2DBA;
+    text-align: center;
+    color: white;
+    margin: 0px 0px 40px;
+}
+
+.section3 {
+    border-color: #1D782F;
+    border-style: solid;
+    border-radius: 20px;
+    background-color: #1D782F;
+    text-align: center;
+    color: white;
+    margin: 0px 0px 40px;
+}
+
+
+    /* 1. Начальное (скрытое) состояние */
+    .fade-in-element {
+        opacity: 0;
+        transform: translateY(50px);
+        transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        will-change: opacity, transform; /* Небольшая оптимизация анимации */
+    }
+
+        /* 2. Конечное (видимое) состояние, добавляется через JS */
+    .fade-in-element.appear {
+        opacity: 1;
+        transform: translateY(0);
+    }
